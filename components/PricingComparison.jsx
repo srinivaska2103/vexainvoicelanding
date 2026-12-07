@@ -230,7 +230,7 @@ export default function PricingComparison() {
             className={`flex-1 py-2 rounded-lg text-xs font-bold transition-all ${
               mobilePlan === plan ? 'bg-white text-blue-700 shadow-sm border border-slate-200' : 'text-slate-500 hover:text-slate-700'
             }`}>
-            {plan === 'monthly' ? 'Monthly — ₹599/mo' : 'Lifetime — ₹59,999'}
+            {plan === 'monthly' ? 'Basic — ₹199/mo' : 'Lifetime — ₹19,999'}
           </button>
         ))}
       </div>
@@ -240,11 +240,11 @@ export default function PricingComparison() {
         <div className="grid grid-cols-[1fr_170px_200px] text-[11px] font-bold uppercase tracking-widest text-slate-500 items-center">
           <div className="py-3.5 px-6">Feature / Capability</div>
           <div className="py-3.5 px-4 text-center border-l border-slate-100 font-extrabold text-slate-700">
-            Monthly — ₹599/month
+            Plans from ₹199/mo
           </div>
           <div className="py-3.5 px-4 text-center border-l border-slate-100 bg-blue-50/70 text-blue-700 font-extrabold flex items-center justify-center gap-1.5">
             <Sparkles className="w-3.5 h-3.5 text-amber-500" />
-            <span>Lifetime — ₹59,999</span>
+            <span>Lifetime — ₹19,999</span>
           </div>
         </div>
       </div>

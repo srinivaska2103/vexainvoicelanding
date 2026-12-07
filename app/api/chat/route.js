@@ -36,9 +36,9 @@ function generateGroundedFallback(message) {
   const lower = message.toLowerCase().trim();
 
   // Pricing & Packages
-  if (lower.includes('price') || lower.includes('cost') || lower.includes('plan') || lower.includes('package') || lower.includes('599') || lower.includes('59,999') || lower.includes('subscription')) {
+  if (lower.includes('price') || lower.includes('cost') || lower.includes('plan') || lower.includes('package') || lower.includes('199') || lower.includes('399') || lower.includes('699') || lower.includes('19,999') || lower.includes('subscription')) {
     return {
-      text: `VEXA Invoice offers two straightforward packages designed for Indian businesses:\n\n• Monthly Plan (₹599/month): Full access to daily invoicing, POS billing, real-time stock & inventory, automatic barcode & SKU generation, GST/HSN reporting, customer/supplier ledgers, purchase orders, expenses, and analytics. Includes a 7-day free trial with no credit card required.\n\n• Lifetime Plan (₹59,999 one-time payment): Zero recurring renewal charges forever. Includes everything in the monthly plan for life, PLUS your own Custom Online Shop Storefront, shop QR code generation & download, customer cart/catalogue ordering, and lifetime free priority support.\n\nWould you like to start your 7-day free trial or compare features?`,
+      text: `VEXA Invoice offers four affordable plans designed for Indian SMEs:\n\n• Basic Plan (₹199/month or ₹1,999/year): GST billing, POS, products, basic inventory & reports, barcode support, single user.\n• Standard Plan (₹399/month or ₹3,999/year — Most Popular): Everything in Basic plus CRM, ledgers, purchase orders, returns, quotations, expenses, employee roles & WhatsApp utility notifications.\n• Premium Plan (₹699/month or ₹6,999/year): Everything in Standard plus Customer Self-Service Portal, Online Shop Storefront, QR Shopping & WhatsApp Marketing Campaign access (prepaid wallet).\n• Lifetime Plan (₹19,999 one-time): Everything in Premium for life with 1st year free custom domain & server hosting (renewal charges apply after 1st year).\n\nWould you like to start your 7-day free trial or compare features?`,
       actions: [
         { label: 'Start Free Trial', href: APP_CONFIG.routes.signup, primary: true },
         { label: 'View Pricing Table', href: APP_CONFIG.routes.pricing }
@@ -47,11 +47,11 @@ function generateGroundedFallback(message) {
   }
 
   // Monthly plan specific
-  if (lower.includes('monthly')) {
+  if (lower.includes('monthly') || lower.includes('annual')) {
     return {
-      text: `The ₹599/month package gives you complete business management capabilities:\n\n• Fast POS counter billing & thermal/PDF receipts\n• Sales invoices & proforma estimates\n• Real-time stock control & low stock alerts\n• Automated barcode and SKU generation & scanning\n• GST & HSN calculation summaries\n• Customer & vendor ledgers\n• Purchase orders and expense tracking\n\nYou can start risk-free with our 7-day full access free trial without entering credit card details.`,
+      text: `Our monthly & annual plans start at just ₹199/month (or ₹1,999/year):\n\n• Basic: ₹199/mo or ₹1,999/yr\n• Standard (Most Popular): ₹399/mo or ₹3,999/yr\n• Premium: ₹699/mo or ₹6,999/yr\n\nSave ~17% when you choose annual billing!`,
       actions: [
-        { label: 'Start 7-Day Free Trial', href: `${APP_CONFIG.routes.signup}?plan=monthly`, primary: true },
+        { label: 'Start 7-Day Free Trial', href: `${APP_CONFIG.routes.signup}?plan=BASIC`, primary: true },
         { label: 'Explore Features', href: APP_CONFIG.routes.features }
       ]
     };
@@ -60,10 +60,9 @@ function generateGroundedFallback(message) {
   // Lifetime plan specific
   if (lower.includes('lifetime')) {
     return {
-      text: `The ₹59,999 Lifetime Plan is a one-time investment with zero recurring software fees:\n\n• 100% of Monthly Features Forever: Full invoicing, POS counter, inventory, barcode, GST, and ledgers.\n• Custom Online Shop Store: A digital catalogue accessible via a custom link or downloadable QR code for shoppers to browse and place orders online.\n• Order-to-Invoice Conversion: Easily convert online customer orders into sales invoices with one click.\n• Lifetime Free Support: Priority technical support included under published terms.\n\nNo monthly or annual renewal charges.`,
+      text: `The ₹19,999 Lifetime Plan is a one-time investment with zero recurring software fees:\n\n• Everything in Premium Forever: Full invoicing, POS, inventory, CRM, Customer Self-Service Portal, Online Shop & QR Shopping.\n• Custom Business Domain & Server Hosting: Free for the 1st year (standard renewal charges apply after the 1st year).\n• Lifetime Support: Included under published terms.`,
       actions: [
-        { label: 'Get Lifetime Plan', href: `${APP_CONFIG.routes.signup}?plan=lifetime`, primary: true },
-        { label: 'Compare Plans', href: APP_CONFIG.routes.pricing }
+        { label: 'View Pricing', href: APP_CONFIG.routes.pricing, primary: true }
       ]
     };
   }
@@ -71,7 +70,7 @@ function generateGroundedFallback(message) {
   // Free trial
   if (lower.includes('trial') || lower.includes('free') || lower.includes('signup') || lower.includes('register') || lower.includes('start')) {
     return {
-      text: `Yes! You can begin right now with our 7-day full access free trial:\n\n• No credit card or upfront payment required\n• Full access to all core billing, POS, and inventory features\n• Quick company onboarding in under 2 minutes\n\nAt the end of 7 days, you can choose to activate the ₹599 monthly subscription or upgrade to lifetime access.`,
+      text: `Yes! You can begin right now with our 7-day full access free trial:\n\n• No credit card or upfront payment required\n• Full access to all core billing, POS, and inventory features\n• Quick company onboarding in under 2 minutes\n\nAt the end of 7 days, you can choose Basic (₹199/mo), Standard (₹399/mo), Premium (₹699/mo), or Lifetime (₹19,999).`,
       actions: [
         { label: 'Start Free Trial Now', href: APP_CONFIG.routes.signup, primary: true },
         { label: 'View Pricing', href: APP_CONFIG.routes.pricing }
@@ -147,7 +146,7 @@ function generateGroundedFallback(message) {
 
   // General default overview
   return {
-    text: `VEXA Invoice is a modern billing, inventory, and business management software for Indian retail shops, garment businesses, and wholesale traders.\n\nIt features fast POS billing, GST & HSN calculations, real-time inventory with automated barcode generation, customer ledgers, and an optional Custom Online Shop Storefront.\n\nWe offer a ₹599/month plan (with a 7-day free trial) and a ₹59,999 Lifetime Access Plan with zero recurring fees.\n\nHow can I help you today?`,
+    text: `VEXA Invoice is a modern billing, inventory, and business management software for Indian retail shops, garment businesses, and wholesale traders.\n\nIt features fast POS billing, GST & HSN calculations, real-time inventory with automated barcode generation, customer ledgers, and an optional Custom Online Shop Storefront.\n\nWe offer a ₹199/month plan (with a 7-day free trial) and a ₹19,999 Lifetime Access Plan with zero recurring fees.\n\nHow can I help you today?`,
     actions: [
       { label: 'Start 7-Day Free Trial', href: APP_CONFIG.routes.signup, primary: true },
       { label: 'View Pricing', href: APP_CONFIG.routes.pricing },

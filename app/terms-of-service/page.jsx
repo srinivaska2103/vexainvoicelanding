@@ -96,7 +96,7 @@ export default function TermsOfServicePage() {
           <div className="p-4 rounded-xl border border-slate-200 bg-slate-50">
             <div className="text-xs font-bold text-slate-500 uppercase tracking-wider">Plan A</div>
             <div className="text-lg font-extrabold text-slate-900 mt-0.5">VEXA Invoice Monthly</div>
-            <div className="text-2xl font-bold text-blue-600 my-1">₹599<span className="text-xs text-slate-500 font-normal"> / month</span></div>
+            <div className="text-2xl font-bold text-blue-600 my-1">₹199<span className="text-xs text-slate-500 font-normal"> / month</span></div>
             <p className="text-xs text-slate-600">
               Includes sales invoicing, proforma estimates, POS counter, inventory & barcode/SKU tracking, GST formulas, customer/supplier ledgers, purchase orders, and business reports.
             </p>
@@ -105,9 +105,9 @@ export default function TermsOfServicePage() {
           <div className="p-4 rounded-xl border-2 border-blue-600 bg-blue-50/40">
             <div className="text-xs font-bold text-blue-700 uppercase tracking-wider">Plan B • Best Value</div>
             <div className="text-lg font-extrabold text-slate-900 mt-0.5">VEXA Invoice Lifetime</div>
-            <div className="text-2xl font-bold text-slate-900 my-1">₹59,999<span className="text-xs text-blue-700 font-semibold"> (One-Time)</span></div>
+            <div className="text-2xl font-bold text-slate-900 my-1">₹19,999<span className="text-xs text-blue-700 font-semibold"> (One-Time)</span></div>
             <p className="text-xs text-slate-700">
-              Includes 100% of the core ₹599 monthly feature set for life with zero recurring renewal charges, plus the Custom Online Shop Store, shop QR download, customer order intake, and lifetime free priority support.
+              Includes 100% of the core ₹199 monthly feature set for life with zero recurring renewal charges, plus the Custom Online Shop Store, shop QR download, customer order intake, and lifetime free priority support.
             </p>
           </div>
         </div>
@@ -127,7 +127,7 @@ export default function TermsOfServicePage() {
           7. Monthly Recurring Billing, Cancellation & Renewal
         </h2>
         <p>
-          Subscribers enrolled in the ₹599 monthly plan authorize recurring billing each month through the authorized payment flow. You may cancel your monthly subscription at any time directly from your account settings. Upon cancellation, your workspace retains active access until the conclusion of the paid billing cycle, after which invoicing actions are paused until renewal.
+          Subscribers enrolled in the ₹199 monthly plan authorize recurring billing each month through the authorized payment flow. You may cancel your monthly subscription at any time directly from your account settings. Upon cancellation, your workspace retains active access until the conclusion of the paid billing cycle, after which invoicing actions are paused until renewal.
         </p>
       </section>
 
@@ -136,7 +136,7 @@ export default function TermsOfServicePage() {
           8. Lifetime Entitlement Scope
         </h2>
         <p>
-          Payment of the ₹59,999 one-time fee grants perpetual software entitlement to the included feature set (core billing, POS, inventory, GST calculations, and the Custom Online Shop Store) with zero future recurring software charges. Lifetime entitlement is non-transferable between unrelated business entities. Lifetime support covers published software troubleshooting and updates for the included modules as detailed in our Support Policy.
+          Payment of the ₹19,999 one-time fee grants perpetual software entitlement to the included feature set (core billing, POS, inventory, GST calculations, and the Custom Online Shop Store) with zero future recurring software charges. Server hosting and custom business domain are not included for free and are billed separately based on your selected server and domain pricing. Lifetime entitlement is non-transferable between unrelated business entities. Lifetime support covers published software troubleshooting and updates for the included modules as detailed in our Support Policy.
         </p>
       </section>
 

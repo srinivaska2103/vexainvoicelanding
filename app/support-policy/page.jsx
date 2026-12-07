@@ -184,7 +184,7 @@ export default function SupportPolicyPage() {
           “Lifetime free support is available for the features included in the VEXA Invoice Lifetime package, subject to the published scope of support.”
         </p>
         <p>
-          Subscribers who purchase the ₹59,999 Lifetime package receive continuous access to standard technical support, troubleshooting, and software maintenance for the included feature set without requiring monthly renewal fees.
+          Subscribers who purchase the ₹19,999 Lifetime package receive continuous access to standard technical support, troubleshooting, and software maintenance for the included feature set without requiring monthly renewal fees.
         </p>
       </section>
 

@@ -74,7 +74,7 @@ export default function FinalCTA() {
               </span>
               <span className="flex items-center gap-1.5">
                 <Check className="w-3.5 h-3.5 text-blue-400 stroke-[3]" />
-                <span>₹599/mo or Lifetime Access</span>
+                <span>Plans from ₹199/mo or Lifetime Access</span>
               </span>
               <span className="flex items-center gap-1.5">
                 <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />

@@ -113,7 +113,7 @@ export default function PrivacyPolicyPage() {
           6. Payment Processing Through Configured Providers
         </h2>
         <p>
-          VEXA Invoice utilizes authorized RBI-compliant third-party payment gateways to process monthly subscription fees (₹599/month) and one-time Lifetime plan purchases (₹59,999).
+          VEXA Invoice utilizes authorized RBI-compliant third-party payment gateways to process monthly subscription fees (₹199/month) and one-time Lifetime plan purchases (₹19,999).
         </p>
         <p>
           Payment instrument details (such as credit/debit card numbers, UPI PINs, or net banking credentials) are captured directly by the payment processor and are never stored on VEXA TECH servers. We receive only transaction settlement identifiers, payment timestamps, and subscription validity tokens.

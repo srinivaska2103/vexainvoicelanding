@@ -40,8 +40,8 @@ export default function AIChatbot() {
   // Suggested questions based on requirements and user's screenshot
   const suggestedQuestions = [
     'What features do you offer?',
-    'Explain the ₹599 monthly plan',
-    'What is included in the ₹59,999 lifetime plan?',
+    'Explain the Basic, Standard & Premium plans',
+    'What is included in the ₹19,999 lifetime plan?',
     'How does billing and access work?',
     'How does the Custom Online Shop Store work?',
     'Does VEXA Invoice support barcode and inventory management?',

@@ -56,8 +56,10 @@ export default function EnquirySection() {
 
   // Packages
   const packageOptions = [
-    '₹599 Monthly Plan',
-    '₹59,999 Lifetime Plan',
+    'Basic Plan — ₹199/mo',
+    'Standard Plan — ₹399/mo',
+    'Premium Plan — ₹699/mo',
+    'Lifetime Plan — ₹19,999',
     'Need Help Choosing'
   ];
 

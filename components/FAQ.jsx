@@ -18,12 +18,12 @@ export default function FAQ() {
       a: 'VEXA Invoice is designed for retail shops, apparel and textile stores, wholesale traders, distributors, hardware merchants, and small-to-medium businesses that need fast billing, inventory control, and GST calculations.'
     },
     {
-      q: 'What is included in the ₹599 monthly package?',
-      a: 'The ₹599/month package gives you complete access to sales invoicing, proforma estimates, fast POS billing, inventory & stock management, automated barcode & SKU generation, GST & HSN calculations, customer/supplier ledgers, purchase orders, expenses, and business analytics.'
+      q: 'What is included in the Basic, Standard & Premium plans?',
+      a: 'Basic (₹199/mo or ₹1,999/yr) covers GST billing, POS, products, basic inventory & reports. Standard (₹399/mo or ₹3,999/yr) adds CRM, ledgers, purchase orders, returns, quotations, expenses, employee roles & WhatsApp utility notifications. Premium (₹699/mo or ₹6,999/yr) unlocks the Customer Self-Service Portal, Online Shop Storefront, QR Shopping & WhatsApp Marketing Campaign access (prepaid wallet).'
     },
     {
-      q: 'What is included in the ₹59,999 lifetime package?',
-      a: 'The ₹59,999 one-time payment includes everything in the monthly plan for life with zero recurring renewal fees, plus the Custom Online Shop Store, shop QR code generation & download, public product catalogue browsing, customer cart & online ordering, and lifetime free support under published terms.'
+      q: 'What is included in the ₹19,999 lifetime package?',
+      a: 'The ₹19,999 one-time payment includes everything in Premium for life with zero recurring software fees, plus 1st year free custom business domain & server hosting (renewal charges apply after the 1st year), setup assistance, and lifetime support under published terms.'
     },
     {
       q: 'Does the lifetime package include the monthly features?',
@@ -35,7 +35,7 @@ export default function FAQ() {
     },
     {
       q: 'How does billing and access work?',
-      a: 'VEXA Invoice is a commercial pay-and-use product. Simply register your business, choose between our affordable ₹599 monthly subscription or the ₹59,999 Lifetime License, and enjoy immediate uninterrupted access to all enterprise billing and inventory tools.'
+      a: 'VEXA Invoice is a commercial pay-and-use product. Simply register your business, choose between our Basic (₹199/mo), Standard (₹399/mo), Premium (₹699/mo) plans (or save with annual billing), or the ₹19,999 Lifetime License.'
     },
     {
       q: 'Can I cancel my monthly subscription?',
@@ -43,7 +43,7 @@ export default function FAQ() {
     },
     {
       q: 'Does the lifetime package have recurring charges?',
-      a: 'No. The lifetime package requires a single one-time payment of ₹59,999 processed securely via authorized checkout. There are no monthly or annual recurring software renewal charges for the included features.'
+      a: 'No recurring software fees. The lifetime package requires a single one-time payment of ₹19,999 for the software licence. Domain and server hosting are free for the 1st year, after which standard renewal charges apply.'
     },
     {
       q: 'What does lifetime free support include?',
